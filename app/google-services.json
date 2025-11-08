@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "977709754741",
+    "project_id": "tourguideapp-35388",
+    "storage_bucket": "tourguideapp-35388.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977709754741:android:c73a56060a277b3e214b3c",
+        "android_client_info": {
+          "package_name": "com.example.tourguideapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4Cy9Z6STn97KCrXsbNxRywx7l3xincuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
